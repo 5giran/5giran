@@ -1,22 +1,30 @@
-# 오기란 Giran Oh · 백엔드 개발자
+<p><img src="assets/banner.svg" width="100%" alt="백엔드 개발자 오기란 Giran Oh"></p>
 
-느린 곳과 깨지는 곳을 재현하고, 측정한 뒤에 고칩니다.
-API와 데이터베이스를 중심으로, 화면부터 배포까지 직접 만듭니다.
+안녕하세요, 백엔드 개발자 오기란입니다.
 
-[ohgiran@gmail.com](mailto:ohgiran@gmail.com) · [Simply Slides 써보기](https://slides.5giran.com)
+다양한 스택으로 서버를 구축하고, 요즘은 화면부터 배포까지 혼자 만든 발표자료 서비스 [Simply Slides](https://slides.5giran.com)를 운영하고 있습니다.<br>
+크래프톤 정글에서 운영체제, 메모리 할당기, 웹 프록시를 직접 구현하며 공부했습니다.
+
+<a href="mailto:ohgiran@gmail.com"><img src="assets/badges/email.svg" alt="이메일 ohgiran@gmail.com"></a>
 
 ## 대표 프로젝트
 
 ### [Simply Slides](https://github.com/5giran/simply-slides)
 
-휴대폰으로 빠르게 만드는 발표자료 서비스. 기획부터 운영까지 혼자 만들었고, 메모리 4GB 서버 한 대에서 운영합니다.
+휴대폰으로 빠르게 만드는 발표자료 서비스.
+
+<p>
+  <img src="assets/slides-memo-draft.png" width="28%" alt="메모로 만든 초안 화면">
+  <img src="assets/slides-edit.png" width="28%" alt="슬라이드 편집 화면">
+  <img src="assets/slides-overview.png" width="28%" alt="슬라이드 전체보기 화면">
+</p>
 
 - 큰 이미지 동시 처리: 픽셀 수 사전 검사와 동시 실행 제한으로 `OutOfMemoryError` 19~20건 → 0건
 - 슬라이드 100장 덱의 공유 조회: 쿼리 112개 → 3개
 
 `Java` `Spring Boot` `MySQL` `Redis` `Docker`
 
-[성능 측정](https://github.com/5giran/simply-slides/blob/main/docs/performance.md) · [기술 결정](https://github.com/5giran/simply-slides/tree/main/docs/decisions)
+[성능 측정](https://github.com/5giran/simply-slides/blob/main/docs/performance.md)과 [기술 결정](https://github.com/5giran/simply-slides/tree/main/docs/decisions)
 
 ### [loop-ad Decision API](https://github.com/5giran/loop-ad_decision)
 
@@ -31,7 +39,11 @@ API와 데이터베이스를 중심으로, 화면부터 배포까지 직접 만�
 
 ### [Pintos](https://github.com/5giran/pintos)
 
-x86-64 교육용 운영체제 팀 프로젝트. 시스템 콜, 보조 페이지 테이블(SPT), 지연 로딩의 구현과 디버깅을 주로 맡았습니다.
+KAIST Pintos를 바탕으로 운영체제의 핵심 기능을 팀원들과 함께 구현하며 공부한 레포입니다.
+
+- 사용자 프로그램: 인자 전달, 시스템 콜, 프로세스 생성과 종료, 파일 디스크립터
+- 가상 메모리: 보조 페이지 테이블(SPT), 지연 로딩, 스택 확장, mmap
+- 구현하면서 만난 문제의 원인과 해결 과정
 
 `C` `GDB` `QEMU`
 
@@ -39,8 +51,6 @@ x86-64 교육용 운영체제 팀 프로젝트. 시스템 콜, 보조 페이지 
 
 | 분야 | 사용 기술 |
 |---|---|
-| 백엔드 | Java, Spring Boot, Python, FastAPI |
-| 데이터 | MySQL, PostgreSQL, Redis |
-| 인프라 | Docker, Nginx, GitHub Actions |
-
-<sub>성능 수치의 측정 조건은 각 저장소에 있습니다. loop-ad 수치는 로컬 환경에서 측정했습니다.</sub>
+| 백엔드 | <img src="assets/badges/java.svg" alt="Java"> <img src="assets/badges/spring-boot.svg" alt="Spring Boot"> <img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/fastapi.svg" alt="FastAPI"> |
+| 데이터 | <img src="assets/badges/mysql.svg" alt="MySQL"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL"> <img src="assets/badges/redis.svg" alt="Redis"> |
+| 인프라 | <img src="assets/badges/aws.svg" alt="AWS"> <img src="assets/badges/docker.svg" alt="Docker"> <img src="assets/badges/nginx.svg" alt="Nginx"> <img src="assets/badges/github-actions.svg" alt="GitHub Actions"> |
