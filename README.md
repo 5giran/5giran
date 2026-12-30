@@ -15,7 +15,7 @@
 
 <p>
   <img src="assets/slides-memo-draft.png" width="28%" alt="메모로 만든 초안 화면">
-  <img src="assets/slides-edit.png" width="28%" alt="슬라이드 편집 화면">
+  <img src="assets/slides-edit.png" width="28%" alt="슬라이드 편집 화면. 문장에서 '메시지'만 강조했다">
   <img src="assets/slides-overview.png" width="28%" alt="슬라이드 전체보기 화면">
 </p>
 
