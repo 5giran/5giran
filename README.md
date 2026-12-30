@@ -19,7 +19,7 @@
   <img src="assets/slides-overview.png" width="28%" alt="슬라이드 전체보기 화면">
 </p>
 
-- 큰 이미지 동시 처리: 동시 실행 제한에 장당 디코딩 메모리 제한(64MB)을 더해 `OutOfMemoryError` 19~20건 → 0건
+- 대용량 이미지 동시 처리: 동시 실행 제한에 장당 디코딩 메모리 제한(64MB)을 더해 `OutOfMemoryError` 19~20건 → 0건
 - 슬라이드 100장 덱의 공유 조회: 쿼리 112개 → 3개
 
 `Java` `Spring Boot` `MySQL` `Redis` `Docker`
